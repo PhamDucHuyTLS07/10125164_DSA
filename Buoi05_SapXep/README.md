@@ -17,6 +17,7 @@ Bubble Sort (a, n)
                 swap(a[j], a[j + 1])
 
 - Viết demo cho 1 array có ít nhất 5 phần tử
+
 using System;
 
 class Program
