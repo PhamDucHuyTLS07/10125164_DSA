@@ -17,7 +17,7 @@ Bubble Sort (a, n)
                 swap(a[j], a[j + 1])
 
 # Viết demo cho 1 array có ít nhất 5 phần tử
-
+'''csharp
 using System;
 
 class Program
@@ -47,7 +47,7 @@ class Program
         }
     }
 }
-
+'''
 # Trình bày bằng ngôn ngữ tự nhiên
 + Đầu tiên tạo mảng có 5 phần tử, sau đó dùng vòng for i từ 0 đến n - 1 để duyệt từ đầu đến phần tử gần cuối để kiểm tra số phần tử cần duyệt
 + vòng for j đi từ 0 đến n - i - 1 dùng để so sánh các phần tử liền kề và giảm đi 1 lần so sánh khi 1 phần tử lớn nhất hoặc nhỏ nhất đứng cuối. 
